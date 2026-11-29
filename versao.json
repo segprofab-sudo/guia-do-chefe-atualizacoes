@@ -1,14 +1,13 @@
 {
-  "versao": "1.33.3",
+  "versao": "1.33.4",
   "data": "2026-11-29",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Documentos do jovem: cada jovem tem 1 MB (documentos + foto do cadastro) e cada arquivo fica com até 200 KB, o que dá 5 documentos por jovem.",
-    "O próprio celular ou computador reduz o arquivo antes de enviar: fotos (tamanho, qualidade e, se precisar, preto e branco, sem perder a leitura) e PDF escaneado grande (refeito com páginas leves, até 6 páginas).",
-    "Grupo novo começa com 120 MB de arquivos (até 120 jovens com 1 MB cada)."
+    "Documentos do jovem: até 10 documentos por jovem. Cada arquivo fica com até 150 KB (a foto tirada no celular fica com cerca de 100 KB) e cada jovem tem 1,5 MB (documentos + foto do cadastro).",
+    "O celular ou computador reduz o arquivo antes de enviar: foto (tamanho, qualidade e preto e branco se precisar, sem perder a leitura) e PDF escaneado (refeito com páginas leves, até 4 páginas por arquivo). A lista mostra o tamanho de cada documento em KB."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.3.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.33.3.exe",
-  "tamanho": 11098402,
-  "sha256": "2241daa0fdac7a02d893f2777c1c09fd1ce0105ca8fcbf91f37448a0fd342f34"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.4.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.33.4.exe",
+  "tamanho": 11099707,
+  "sha256": "14d95353c63aa5ccdbb0a00598e42871fe6ca9364c9d2446c90df62e883aa6f0"
 }
