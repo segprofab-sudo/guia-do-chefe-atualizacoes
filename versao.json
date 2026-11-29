@@ -1,12 +1,13 @@
 {
-  "versao": "1.33.1",
+  "versao": "1.33.2",
   "data": "2026-11-29",
   "motor": "electron-22.3.27",
   "novidades": [
-    "O acesso do administrador master do sistema nunca é retirado: ele não perde o papel de administrador nem a marca de suporte, ninguém limita os módulos dele, e a conta dele (excluir, desativar, senha, dados) só ele mesmo altera. Em Usuários & Perfis, a linha dele aparece como \"Master do sistema\" para os outros administradores."
+    "Documentos do jovem: o espaço de cada jovem passou de 2 MB para 3 MB (documentos + foto do cadastro). Cada arquivo continua até 1 MB, em PDF ou foto.",
+    "Novo botão \"Tirar foto\" nos documentos do jovem: abre direto a câmera do celular para fotografar o documento, e a foto é reduzida sozinha antes de enviar. O botão \"Enviar PDF ou foto\" continua para arquivos já salvos."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.1.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.33.1.exe",
-  "tamanho": 10403453,
-  "sha256": "a413cd4a014bc7c01e544bef01dc477c7e127218e4492627c415c214ca48862d"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.2.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.33.2.exe",
+  "tamanho": 10404556,
+  "sha256": "a4bf3d03b3d246ffcf83cf5ce18589eee797210f77677c44d827d3858ebaf9e8"
 }
