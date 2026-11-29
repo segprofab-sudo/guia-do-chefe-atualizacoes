@@ -1,16 +1,12 @@
 {
-  "versao": "1.33.0",
+  "versao": "1.33.1",
   "data": "2026-11-29",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Suporte do sistema: o administrador master vê o sistema com a marca do Guia do Chefe (bússola) em qualquer grupo, com o nome do grupo ativo no menu. Na área Grupos há uma chave para ver com o logo e as cores do grupo, como os usuários dele veem.",
-    "Área Grupos: botão \"Configurar\" em cada grupo (entra no grupo e abre a Identidade) e \"Entrar e configurar o grupo\" logo depois de criar o administrador de um grupo novo.",
-    "Identidade do grupo amarrada ao grupo ativo: se o suporte trocar de grupo com a tela aberta, ela recarrega, e logo, cores, PIX e dados sempre vão para o grupo certo, sem mexer nos outros grupos.",
-    "Grupo novo sem logo aparece com a bússola do Guia do Chefe (antes aparecia o brasão do Atalaias), também nos documentos; o menu mostra o nome do próprio grupo.",
-    "Identidade do grupo: novo campo Modalidade (Básica, Do Mar, Do Ar)."
+    "O acesso do administrador master do sistema nunca é retirado: ele não perde o papel de administrador nem a marca de suporte, ninguém limita os módulos dele, e a conta dele (excluir, desativar, senha, dados) só ele mesmo altera. Em Usuários & Perfis, a linha dele aparece como \"Master do sistema\" para os outros administradores."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.33.0.exe",
-  "tamanho": 10399298,
-  "sha256": "159d3a24462872483b1f97df2c106cfd37883e15045b0b220ae4d66a09e2742b"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.1.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.33.1.exe",
+  "tamanho": 10403453,
+  "sha256": "a413cd4a014bc7c01e544bef01dc477c7e127218e4492627c415c214ca48862d"
 }
