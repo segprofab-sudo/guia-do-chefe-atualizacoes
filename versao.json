@@ -1,16 +1,16 @@
 {
-  "versao": "1.31.0",
-  "data": "2026-11-22",
+  "versao": "1.32.0",
+  "data": "2026-11-29",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Vários grupos no mesmo sistema: nova área \"Grupos do sistema\" (só do administrador master) para cadastrar um grupo escoteiro novo, criar o primeiro administrador dele (com senha provisória), acompanhar jovens, usuários, último acesso e o espaço de cada grupo.",
-    "O administrador master agora é também o suporte de todos os grupos: pela barra do topo ou pela área Grupos, ele entra em qualquer grupo e faz tudo lá. As telas mostram só o grupo ativo, sem misturar os dados dos grupos.",
-    "Documentos do jovem com limites novos para caber vários grupos no plano gratuito: cada arquivo até 1 MB, cada jovem até 2 MB (documentos + foto) e cada grupo com o seu espaço (60 MB, ajustável pelo master). As fotos dos documentos são reduzidas sozinhas até uns 350 KB.",
-    "Reenviar um documento que a chefia recusou substitui o recusado, sem ocupar espaço a mais.",
-    "Limpeza do banco: registros de auditoria e lixeira que sobravam dos testes automáticos foram removidos (eram quase 20 MB)."
+    "Ficha do adulto (Chefes) com \"Cargo no grupo\": Diretoria ou Comissão Fiscal, separado da função na seção. Quem é diretor e chefe de seção agora fica com as duas coisas.",
+    "Diretoria tem acesso a todo o grupo (todas as seções), mesmo sendo chefe de uma seção.",
+    "Comissão Fiscal: mantém o que tem como chefe e consulta o Financeiro, a Prestação de contas, as Vendas e as Atas do grupo, só para ver (vale também para pai ou mãe eleito, sem ser chefe).",
+    "Usuários & Perfis mostra o cargo de cada pessoa (Diretoria ou Comissão Fiscal).",
+    "Função, seção e cargo da ficha agora só o administrador altera. Quem estava como \"Diretoria\" na função passou para o cargo Diretoria, mantendo a seção."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.31.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.31.0.exe",
-  "tamanho": 10391895,
-  "sha256": "b7a3e2c325df95994a8751fce9dc308fa1ff9012e0e92704a42f9ea10eeaad63"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.32.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.32.0.exe",
+  "tamanho": 10398162,
+  "sha256": "4e40ae0043fbf79ae041296ce886e609793287770c048bc812dc9ff9b3352155"
 }
