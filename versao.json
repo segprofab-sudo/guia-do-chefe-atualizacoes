@@ -1,16 +1,12 @@
 {
-  "versao": "1.32.0",
+  "versao": "1.32.1",
   "data": "2026-11-29",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Ficha do adulto (Chefes) com \"Cargo no grupo\": Diretoria ou Comissão Fiscal, separado da função na seção. Quem é diretor e chefe de seção agora fica com as duas coisas.",
-    "Diretoria tem acesso a todo o grupo (todas as seções), mesmo sendo chefe de uma seção.",
-    "Comissão Fiscal: mantém o que tem como chefe e consulta o Financeiro, a Prestação de contas, as Vendas e as Atas do grupo, só para ver (vale também para pai ou mãe eleito, sem ser chefe).",
-    "Usuários & Perfis mostra o cargo de cada pessoa (Diretoria ou Comissão Fiscal).",
-    "Função, seção e cargo da ficha agora só o administrador altera. Quem estava como \"Diretoria\" na função passou para o cargo Diretoria, mantendo a seção."
+    "Usuários & Perfis: nova coluna \"Cargo no grupo\" para escolher Diretoria ou Comissão Fiscal direto na lista de usuários. Se a pessoa ainda não tem ficha de adulto (por exemplo, um pai ou mãe eleito para a Comissão Fiscal), o sistema cria a ficha na hora, ligada à família dela."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.32.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.32.0.exe",
-  "tamanho": 10398162,
-  "sha256": "4e40ae0043fbf79ae041296ce886e609793287770c048bc812dc9ff9b3352155"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.32.1.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.32.1.exe",
+  "tamanho": 10395025,
+  "sha256": "2f698961eddf1c281d169cf7c905ef28005fb0bbdde2cfd261051cd5496d5f58"
 }
