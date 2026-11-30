@@ -1,13 +1,12 @@
 {
-  "versao": "1.33.4",
-  "data": "2026-11-29",
+  "versao": "1.33.5",
+  "data": "2026-11-30",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Documentos do jovem: até 10 documentos por jovem. Cada arquivo fica com até 150 KB (a foto tirada no celular fica com cerca de 100 KB) e cada jovem tem 1,5 MB (documentos + foto do cadastro).",
-    "O celular ou computador reduz o arquivo antes de enviar: foto (tamanho, qualidade e preto e branco se precisar, sem perder a leitura) e PDF escaneado (refeito com páginas leves, até 4 páginas por arquivo). A lista mostra o tamanho de cada documento em KB."
+    "O administrador master só aparece no grupo onde está cadastrado de verdade. Quando ele entra em outro grupo como suporte, a ficha de chefe, a família e os jovens dele não aparecem nas listas desse grupo, e as pessoas de lá não veem o usuário dele (Usuários & Perfis, Agenda do Chefe, avisos e notificações)."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.4.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.33.4.exe",
-  "tamanho": 11099707,
-  "sha256": "14d95353c63aa5ccdbb0a00598e42871fe6ca9364c9d2446c90df62e883aa6f0"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.33.5.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.33.5.exe",
+  "tamanho": 11101179,
+  "sha256": "22bb92dac38120f9b412f7e559ec1e811abddac54c22e0d40f2c83a25acb5d59"
 }
