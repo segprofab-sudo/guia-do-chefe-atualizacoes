@@ -1,13 +1,13 @@
 {
-  "versao": "1.37.0",
+  "versao": "1.38.0",
   "data": "2026-12-13",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro: novas categorias de receita, com descrição: Mensalidades, Contribuições extraordinárias, Inscrições, Eventos, Acampamentos, Campanhas, Doações, Patrocínios, Parcerias, Venda de produtos, Arrecadações, Rendimentos financeiros, Reembolsos recebidos e Outras receitas.",
-    "Cada categoria cai sozinha na conta certa do plano de contas (dá para mudar em Estrutura financeira > Regras). Os lançamentos antigos continuam com a categoria que tinham."
+    "Financeiro: subcategorias prontas para as receitas. Eventos agora tem Almoço, Jantar, Galeto, Churrasco, Café colonial, Pastelada/Pizzada, Bingo, Festa junina, Halloween, Natal, Dia das Crianças, Gincana e Cantina (sem a Feijoada). Rendimentos financeiros tem Poupança e Aplicação.",
+    "Em todas as categorias existe a opção \"Outro (escrever)\". O diretor financeiro pode guardar o que escreveu na lista do grupo para as próximas vezes (os outros grupos não veem). Rifa foi para Campanhas e Bazar para Arrecadações."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.37.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.37.0.exe",
-  "tamanho": 11117795,
-  "sha256": "8cdeb2172ffc6f2a8ef06d4a501a73bac362705d60532a91cefbcd635f8cf661"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.38.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.38.0.exe",
+  "tamanho": 11121566,
+  "sha256": "20fa133b23d0b388d6230b92590dc44feac32d6a010517548631ec0e4853bb81"
 }
