@@ -1,18 +1,12 @@
 {
-  "versao": "1.36.0",
+  "versao": "1.36.1",
   "data": "2026-12-13",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro (versão online): nova aba Fechamento. O mês fechado trava lançamentos com data dele em todas as telas, e a reabertura exige motivo. Também é possível fechar o ano.",
-    "Conferir com o extrato do banco (ou com a contagem do dinheiro do caixa): se bater, tudo fica marcado como conferido; se não, mostra a diferença.",
-    "Estorno: lançamento errado é corrigido com um lançamento ao contrário, sem apagar nada. Despesas podem ser divididas entre centros de custo (rateio).",
-    "Comprovantes: anexe nota, recibo ou foto às contas a pagar e a receber, aos lançamentos e aos bens (o sistema reduz o arquivo sozinho).",
-    "Nova aba Contabilidade: receitas e despesas por conta, balancete, fluxo de caixa mês a mês (caixa e banco), resultado por centro de custo e orçamento previsto x realizado, tudo imprimível.",
-    "Nova aba Patrimônio: barracas, embarcações, equipamentos e outros bens com número, valor, local, responsável e baixa.",
-    "Termo de passagem de gestão (Estrutura financeira > Diretorias): saldos, contas em aberto, patrimônio e pendências na data, com assinaturas de quem entrega e de quem recebe. Ao concluir, a nova diretoria vira a vigente."
+    "Financeiro: as categorias (Atividade, Doação, Evento, Mensalidade, Alimentação…) apareciam repetidas ao lançar no caixa. Agora cada uma aparece uma vez só. Nenhum lançamento foi alterado."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.36.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.36.0.exe",
-  "tamanho": 11114365,
-  "sha256": "97216e52656d9cd700acfe22c753dd3843e8dc615277322eba4b93ad43415d1d"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.36.1.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.36.1.exe",
+  "tamanho": 11121447,
+  "sha256": "3306c2578d5106e6eed1554e6db649bc43da06a37f185acf27a335f6f2df8ac3"
 }
