@@ -1,15 +1,18 @@
 {
-  "versao": "1.35.0",
+  "versao": "1.36.0",
   "data": "2026-12-13",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro (versão online): dinheiro em caixa e dinheiro no banco agora são controles separados, cada um com seu saldo e extrato. Mensalidades, vendas e lançamentos entram sozinhos no lugar certo: dinheiro no caixa; PIX, cartão e transferência no banco.",
-    "Nova aba Caixa e banco: depositar o dinheiro do caixa no banco, sacar do banco para o caixa e outras transferências (não contam como receita nem despesa), com estorno se lançar errado.",
-    "Novas abas Contas a pagar e Contas a receber: vencimento, parcelas, pagamento em partes, aprovação pelo presidente ou diretor financeiro (quem lança não aprova) e aviso de contas vencidas. O Painel mostra caixa, banco, a pagar e a receber.",
-    "Caixa & movimentos: ao lançar, escolha se o dinheiro entrou/saiu do caixa ou do banco. Lançamentos sem essa informação ficam marcados como 'a classificar'."
+    "Financeiro (versão online): nova aba Fechamento. O mês fechado trava lançamentos com data dele em todas as telas, e a reabertura exige motivo. Também é possível fechar o ano.",
+    "Conferir com o extrato do banco (ou com a contagem do dinheiro do caixa): se bater, tudo fica marcado como conferido; se não, mostra a diferença.",
+    "Estorno: lançamento errado é corrigido com um lançamento ao contrário, sem apagar nada. Despesas podem ser divididas entre centros de custo (rateio).",
+    "Comprovantes: anexe nota, recibo ou foto às contas a pagar e a receber, aos lançamentos e aos bens (o sistema reduz o arquivo sozinho).",
+    "Nova aba Contabilidade: receitas e despesas por conta, balancete, fluxo de caixa mês a mês (caixa e banco), resultado por centro de custo e orçamento previsto x realizado, tudo imprimível.",
+    "Nova aba Patrimônio: barracas, embarcações, equipamentos e outros bens com número, valor, local, responsável e baixa.",
+    "Termo de passagem de gestão (Estrutura financeira > Diretorias): saldos, contas em aberto, patrimônio e pendências na data, com assinaturas de quem entrega e de quem recebe. Ao concluir, a nova diretoria vira a vigente."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.35.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.35.0.exe",
-  "tamanho": 11110082,
-  "sha256": "0734e5bf5544b1613c343c26a7efbd87003443385820ed261944204f5687f609"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.36.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.36.0.exe",
+  "tamanho": 11114365,
+  "sha256": "97216e52656d9cd700acfe22c753dd3843e8dc615277322eba4b93ad43415d1d"
 }
