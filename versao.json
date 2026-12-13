@@ -1,13 +1,16 @@
 {
-  "versao": "1.38.0",
+  "versao": "1.39.0",
   "data": "2026-12-13",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro: subcategorias prontas para as receitas. Eventos agora tem Almoço, Jantar, Galeto, Churrasco, Café colonial, Pastelada/Pizzada, Bingo, Festa junina, Halloween, Natal, Dia das Crianças, Gincana e Cantina (sem a Feijoada). Rendimentos financeiros tem Poupança e Aplicação.",
-    "Em todas as categorias existe a opção \"Outro (escrever)\". O diretor financeiro pode guardar o que escreveu na lista do grupo para as próximas vezes (os outros grupos não veem). Rifa foi para Campanhas e Bazar para Arrecadações."
+    "Financeiro: poupança e aplicações viram contas próprias (Caixa e banco > Cadastrar poupança ou aplicação). O Painel mostra separado o dinheiro em caixa, no banco e aplicado.",
+    "Aplicar e resgatar são transferências entre o banco e a aplicação: não contam como receita nem despesa.",
+    "Lançar rendimento: o rendimento do mês entra como receita (Rendimentos financeiros) e o imposto que o banco desconta (IR e IOF) como despesa (Impostos sobre aplicações), na própria aplicação, para o saldo bater com o extrato.",
+    "Lembrete: do dia 1 ao 10 de cada mês, o tesoureiro e o diretor financeiro são avisados das aplicações sem rendimento lançado no mês anterior.",
+    "Segurança dos saldos: o sistema não aceita mais rendimento, transferência ou pagamento com data anterior ao saldo inicial da conta (antes ele ficava fora do saldo sem aviso)."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.38.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.38.0.exe",
-  "tamanho": 11121566,
-  "sha256": "20fa133b23d0b388d6230b92590dc44feac32d6a010517548631ec0e4853bb81"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.39.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.39.0.exe",
+  "tamanho": 11119547,
+  "sha256": "679afc627563fc0c576af3474b64f66bf49e2dc841756b2f0e54f839a14fc72a"
 }
