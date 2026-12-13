@@ -1,12 +1,13 @@
 {
-  "versao": "1.36.1",
+  "versao": "1.37.0",
   "data": "2026-12-13",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro: as categorias (Atividade, Doação, Evento, Mensalidade, Alimentação…) apareciam repetidas ao lançar no caixa. Agora cada uma aparece uma vez só. Nenhum lançamento foi alterado."
+    "Financeiro: novas categorias de receita, com descrição: Mensalidades, Contribuições extraordinárias, Inscrições, Eventos, Acampamentos, Campanhas, Doações, Patrocínios, Parcerias, Venda de produtos, Arrecadações, Rendimentos financeiros, Reembolsos recebidos e Outras receitas.",
+    "Cada categoria cai sozinha na conta certa do plano de contas (dá para mudar em Estrutura financeira > Regras). Os lançamentos antigos continuam com a categoria que tinham."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.36.1.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.36.1.exe",
-  "tamanho": 11121447,
-  "sha256": "3306c2578d5106e6eed1554e6db649bc43da06a37f185acf27a335f6f2df8ac3"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.37.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.37.0.exe",
+  "tamanho": 11117795,
+  "sha256": "8cdeb2172ffc6f2a8ef06d4a501a73bac362705d60532a91cefbcd635f8cf661"
 }
