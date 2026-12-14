@@ -1,13 +1,12 @@
 {
-  "versao": "1.40.0",
+  "versao": "1.41.0",
   "data": "2026-12-14",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro: a função de tesoureiro saiu do sistema. Tudo o que era dele (lançar, pagar, receber, transferir entre caixa e banco, conferir com o extrato, estornar e lançar rendimentos) passou para o diretor financeiro.",
-    "O lembrete mensal de rendimento das aplicações vai para o diretor financeiro. Conta a pagar que ele lança continua sendo aprovada pelo presidente."
+    "Financeiro: o diretor financeiro lança e aprova. A conta a pagar lançada por ele já fica aprovada (o sistema registra quem aprovou e quando), sem precisar esperar outra pessoa. A alçada de aprovação saiu das Regras."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.40.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.40.0.exe",
-  "tamanho": 11120986,
-  "sha256": "9987ed889245f206f18823edf86354bd314a36302f160e15a99858706da56769"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.41.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.41.0.exe",
+  "tamanho": 11123780,
+  "sha256": "061886504f15fefb7ff5907042b2f5fa99082cb8a77f323a2412a977738ea53b"
 }
