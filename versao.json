@@ -1,12 +1,14 @@
 {
-  "versao": "1.42.2",
+  "versao": "1.43.0",
   "data": "2026-12-14",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Auditoria: a troca de grupo do administrador master (seletor de grupo no topo) não aparece mais na Auditoria de nenhum grupo, e os registros antigos dessas trocas foram retirados."
+    "Vendas pelo celular: botão \"Ler pela câmera do celular\" no caixa. Aponte a câmera para o código de barras do produto e ele entra no carrinho (igual ao leitor USB). Com a câmera parada sobre o produto conta uma unidade só; para mais uma, tire da frente e aponte de novo, ou use o + do carrinho.",
+    "Almoxarifado: a câmera também lê o código ao cadastrar um produto e na Entrada/saída de estoque.",
+    "Presença: a mesma carteirinha parada na frente da câmera conta uma vez só."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.42.2.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.42.2.exe",
-  "tamanho": 11130733,
-  "sha256": "20b38e44643d0f48fdd0d49a9f2fa1e1ea13977b5e8f0152cc103269d4f72d14"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.43.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.43.0.exe",
+  "tamanho": 11135367,
+  "sha256": "66e47afaa2e1b619efa47661ff24b6cb4e70923589a0b5cc4beffb5c650ff40a"
 }
