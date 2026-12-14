@@ -1,15 +1,12 @@
 {
-  "versao": "1.42.0",
+  "versao": "1.42.1",
   "data": "2026-12-14",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Auditoria completa: agora ficam registrados desativar e reativar acesso, troca de senha, criar e excluir login, mudanças nas fichas de chefes e jovens (ativo, função, cargo, seção), perfis de acesso, permissões de módulo e função financeira — sempre com o nome de quem fez e de quem foi alterado.",
-    "Tela de Auditoria com filtro por tipo e por período, e botão \"Carregar mais\" (antes mostrava só as 300 últimas).",
-    "Correção: a tela de Usuários mostrava como ativo quem estava desativado quando o sistema passava de 1.000 logins. Agora lê todos.",
-    "Segurança: só o administrador do grupo consegue ler a auditoria."
+    "Correção: excluir um grupo inteiro (painel Grupos do sistema) voltou a funcionar quando o grupo usa o Financeiro completo. As proteções do dia a dia (diretoria com mandato, mês fechado, termo de passagem, auditoria) continuam valendo."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.42.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.42.0.exe",
-  "tamanho": 11127426,
-  "sha256": "865cb8baa709edff165c27b57d515ee4eb20ba1f076934696103ce0efc45b6b1"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.42.1.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.42.1.exe",
+  "tamanho": 11124631,
+  "sha256": "dff2511640672fa44f09152871c415526dffac302226f68b1437723977ee363d"
 }
