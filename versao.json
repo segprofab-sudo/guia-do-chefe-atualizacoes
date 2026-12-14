@@ -1,12 +1,12 @@
 {
-  "versao": "1.42.1",
+  "versao": "1.42.2",
   "data": "2026-12-14",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Correção: excluir um grupo inteiro (painel Grupos do sistema) voltou a funcionar quando o grupo usa o Financeiro completo. As proteções do dia a dia (diretoria com mandato, mês fechado, termo de passagem, auditoria) continuam valendo."
+    "Auditoria: a troca de grupo do administrador master (seletor de grupo no topo) não aparece mais na Auditoria de nenhum grupo, e os registros antigos dessas trocas foram retirados."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.42.1.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.42.1.exe",
-  "tamanho": 11124631,
-  "sha256": "dff2511640672fa44f09152871c415526dffac302226f68b1437723977ee363d"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.42.2.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.42.2.exe",
+  "tamanho": 11130733,
+  "sha256": "20b38e44643d0f48fdd0d49a9f2fa1e1ea13977b5e8f0152cc103269d4f72d14"
 }
