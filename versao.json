@@ -1,12 +1,15 @@
 {
-  "versao": "1.41.0",
+  "versao": "1.42.0",
   "data": "2026-12-14",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro: o diretor financeiro lança e aprova. A conta a pagar lançada por ele já fica aprovada (o sistema registra quem aprovou e quando), sem precisar esperar outra pessoa. A alçada de aprovação saiu das Regras."
+    "Auditoria completa: agora ficam registrados desativar e reativar acesso, troca de senha, criar e excluir login, mudanças nas fichas de chefes e jovens (ativo, função, cargo, seção), perfis de acesso, permissões de módulo e função financeira — sempre com o nome de quem fez e de quem foi alterado.",
+    "Tela de Auditoria com filtro por tipo e por período, e botão \"Carregar mais\" (antes mostrava só as 300 últimas).",
+    "Correção: a tela de Usuários mostrava como ativo quem estava desativado quando o sistema passava de 1.000 logins. Agora lê todos.",
+    "Segurança: só o administrador do grupo consegue ler a auditoria."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.41.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.41.0.exe",
-  "tamanho": 11123780,
-  "sha256": "061886504f15fefb7ff5907042b2f5fa99082cb8a77f323a2412a977738ea53b"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.42.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.42.0.exe",
+  "tamanho": 11127426,
+  "sha256": "865cb8baa709edff165c27b57d515ee4eb20ba1f076934696103ce0efc45b6b1"
 }
