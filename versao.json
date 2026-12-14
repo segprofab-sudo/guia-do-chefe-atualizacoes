@@ -1,16 +1,13 @@
 {
-  "versao": "1.39.0",
-  "data": "2026-12-13",
+  "versao": "1.40.0",
+  "data": "2026-12-14",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Financeiro: poupança e aplicações viram contas próprias (Caixa e banco > Cadastrar poupança ou aplicação). O Painel mostra separado o dinheiro em caixa, no banco e aplicado.",
-    "Aplicar e resgatar são transferências entre o banco e a aplicação: não contam como receita nem despesa.",
-    "Lançar rendimento: o rendimento do mês entra como receita (Rendimentos financeiros) e o imposto que o banco desconta (IR e IOF) como despesa (Impostos sobre aplicações), na própria aplicação, para o saldo bater com o extrato.",
-    "Lembrete: do dia 1 ao 10 de cada mês, o tesoureiro e o diretor financeiro são avisados das aplicações sem rendimento lançado no mês anterior.",
-    "Segurança dos saldos: o sistema não aceita mais rendimento, transferência ou pagamento com data anterior ao saldo inicial da conta (antes ele ficava fora do saldo sem aviso)."
+    "Financeiro: a função de tesoureiro saiu do sistema. Tudo o que era dele (lançar, pagar, receber, transferir entre caixa e banco, conferir com o extrato, estornar e lançar rendimentos) passou para o diretor financeiro.",
+    "O lembrete mensal de rendimento das aplicações vai para o diretor financeiro. Conta a pagar que ele lança continua sendo aprovada pelo presidente."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.39.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.39.0.exe",
-  "tamanho": 11119547,
-  "sha256": "679afc627563fc0c576af3474b64f66bf49e2dc841756b2f0e54f839a14fc72a"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.40.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.40.0.exe",
+  "tamanho": 11120986,
+  "sha256": "9987ed889245f206f18823edf86354bd314a36302f160e15a99858706da56769"
 }
