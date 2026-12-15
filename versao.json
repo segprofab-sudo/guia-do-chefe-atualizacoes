@@ -1,14 +1,15 @@
 {
-  "versao": "1.43.0",
-  "data": "2026-12-14",
+  "versao": "1.44.0",
+  "data": "2026-12-15",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Vendas pelo celular: botão \"Ler pela câmera do celular\" no caixa. Aponte a câmera para o código de barras do produto e ele entra no carrinho (igual ao leitor USB). Com a câmera parada sobre o produto conta uma unidade só; para mais uma, tire da frente e aponte de novo, ou use o + do carrinho.",
-    "Almoxarifado: a câmera também lê o código ao cadastrar um produto e na Entrada/saída de estoque.",
-    "Presença: a mesma carteirinha parada na frente da câmera conta uma vez só."
+    "Jovem que completou 18 anos: a partir do dia seguinte ao aniversário aparece na ficha dele o aviso com o botão \"Transformar em associado\". O cadastro de associado é criado com os dados do jovem.",
+    "Na mesma janela você escolhe, para cada responsável, Manter ou Remover. Ao remover: quem também cuida de um irmão ou é chefe perde só o vínculo com este jovem; quem tem mensalidades ou pagamentos é desativado (o histórico fica guardado); os outros são apagados e vão para a Lixeira.",
+    "Painel: cartão \"Jovens que fizeram 18 anos\" com quem ainda falta transformar.",
+    "Programa instalado: corrigido o vínculo de responsável com jovem sem seção."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.43.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.43.0.exe",
-  "tamanho": 11135367,
-  "sha256": "66e47afaa2e1b619efa47661ff24b6cb4e70923589a0b5cc4beffb5c650ff40a"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.44.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.44.0.exe",
+  "tamanho": 11132382,
+  "sha256": "4d80abb799f72209fd62985be1af1454ab3bd17684273576d0dec82d785b4772"
 }
