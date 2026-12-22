@@ -1,18 +1,13 @@
 {
-  "versao": "1.49.0",
+  "versao": "1.50.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Avisos para seções escolhidas: em \"Para quem\", marque Grupo todo ou só as seções. A família só recebe e só vê o aviso da seção do filho, e o \"Lido por X de Y\" conta só quem devia ler.",
-    "Quem não confirmar a leitura em 2 dias recebe um lembrete automático (dá para desligar em cada aviso). Na lista de quem leu, o botão \"Lembrar quem não leu\" avisa na hora, no máximo uma vez por dia.",
-    "Botão WhatsApp no aviso: abre o WhatsApp com o texto pronto para mandar no grupo das famílias.",
-    "Lembrete do evento para as famílias 2 dias antes, com data, hora, local, recado da chefia e o que levar. Reunião de sede comum não gera lembrete, para não encher o celular dos pais.",
-    "Inscrições que terminam amanhã: as famílias que ainda não inscreveram o filho recebem um lembrete.",
-    "Cadastro duplicado: \"José da Silva\" e \"jose  da silva\" agora são reconhecidos como o mesmo nome em Jovens, Associados e Chefes (nova ficha de chefe com nome repetido pede confirmação).",
-    "Depois de cada atualização, a chefia vê uma vez esta lista do que mudou. Para ver de novo, toque na versão no rodapé do menu."
+    "Perfis prontos de acesso: em Usuários & Perfis → Acessos, escolha Chefe de seção, Assistente de seção, Secretário(a), Diretor(a) financeiro(a), Intendente (material), Presidente/diretoria, Comissão fiscal ou Acesso completo. Os módulos já vêm marcados e dá para ajustar um a um (vira \"Personalizado\").",
+    "Progressão do Programa Educativo conferida: pais e o próprio jovem só consultam. Não conseguem incluir, alterar nem apagar nada (nem pelo celular, nem por outro caminho)."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.49.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.49.0.exe",
-  "tamanho": 11182380,
-  "sha256": "e6ea40c424760c57f2611460309525c92a2a73b22556fdb502b7ad493c0a1fd2"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.50.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.50.0.exe",
+  "tamanho": 11182154,
+  "sha256": "f5254a4838dbf60b9b595d38191cc72485cb27c65df6c0c64b38329465cd6dde"
 }
