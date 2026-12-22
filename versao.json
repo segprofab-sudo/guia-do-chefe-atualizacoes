@@ -1,15 +1,15 @@
 {
-  "versao": "1.47.0",
+  "versao": "1.48.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Pix com o valor já preenchido: em Minha família → Mensalidades, o botão \"Pagar com Pix\" mostra o QR e o copia e cola com o valor e um código que identifica o pagamento. Usa a chave Pix do próprio grupo (Identidade do grupo), em qualquer banco.",
-    "Financeiro → Conferir Pix: envie o extrato do banco em OFX ou CSV (qualquer banco). O sistema lê as entradas e sugere de qual mensalidade é cada uma (pelo código, pelo nome de quem pagou ou pelo valor). A tesouraria confirma e a baixa sai com recibo e lançamento no caixa.",
-    "O mesmo extrato pode ser enviado de novo sem duplicar nada. Créditos que não são mensalidade (doação, venda) ficam marcados como \"não é mensalidade\".",
-    "A cobrança pelo WhatsApp agora explica como pagar pelo botão de Pix."
+    "Inscrição em eventos pelos pais: na atividade da Agenda, em \"Participantes e segurança\" → Inscrições, a chefia liga a inscrição pelo celular com prazo, vagas, valor, valor para irmão, forma de pagamento (Pix na hora ou junto com a mensalidade) e recado para os pais. Os responsáveis recebem um aviso.",
+    "Em Minha família (e no Painel dos pais) aparece \"Inscrições abertas\": o responsável inscreve o filho, autoriza na mesma hora e paga pelo Pix do grupo com o valor já preenchido. Pode desistir até o fim do prazo.",
+    "Vagas e fila de espera: lotou, entra na fila sem cobrança; abriu vaga, o primeiro da fila é avisado. Vaga reservada e não paga no prazo volta para a fila.",
+    "O pagamento da inscrição entra no caixa como \"Inscrições\", com recibo, e pode ser conferido pelo extrato do banco em Financeiro → Conferir Pix. A chefia também pode marcar \"Recebi em dinheiro\"."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.47.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.47.0.exe",
-  "tamanho": 11166064,
-  "sha256": "316b8eb2d4b2ef54a244bd40fac1ed355baf7a25cb0bfa7116e1484454871019"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.48.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.48.0.exe",
+  "tamanho": 11177582,
+  "sha256": "0d77164f7f0634f949453abd795b5b6891418155e591ea83765f944a7e4f0f73"
 }
