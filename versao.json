@@ -1,15 +1,15 @@
 {
-  "versao": "1.53.0",
+  "versao": "1.54.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Cadastro de grupo novo só com convite: o administrador do sistema gera o convite em Grupos e manda o link. Cada convite serve uma vez e vale 30 dias.",
-    "Login separado por grupo: na tela de entrada há o campo Grupo (número/UF, ex.: 313/RS). O mesmo usuário pode existir em grupos diferentes. O aparelho lembra o grupo para a próxima vez.",
-    "Quem já tinha login continua entrando do mesmo jeito, com ou sem o grupo preenchido.",
-    "Os cartões de acesso agora trazem o grupo junto do login."
+    "Proteção de dados (LGPD): Termos de uso e Política de privacidade, com links na tela de entrada e no cadastro.",
+    "No primeiro acesso cada pessoa lê um resumo e aceita os termos. Pais e responsáveis autorizam, em destaque, o uso dos dados dos filhos.",
+    "Identidade do grupo: novo campo Encarregado de dados (quem atende os pedidos das famílias sobre os dados).",
+    "Usuários: o administrador vê quem já aceitou os termos e quem ainda vai aceitar."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.53.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.53.0.exe",
-  "tamanho": 11193199,
-  "sha256": "a0252c672c02041ee2621ad1038348ebaae5a74381989bd494d8c4620179dcb6"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.54.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.54.0.exe",
+  "tamanho": 11199698,
+  "sha256": "c1ea7b5ad478ee824a3bfef6c388914cb58140cd12ad6979b9367f0d43d983cb"
 }
