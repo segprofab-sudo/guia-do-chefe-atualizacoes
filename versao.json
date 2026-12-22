@@ -1,14 +1,16 @@
 {
-  "versao": "1.50.1",
+  "versao": "1.51.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Perfis prontos de acesso: em Usuários & Perfis → Acessos, escolha Chefe de seção, Assistente de seção, Secretário(a), Diretor(a) financeiro(a), Intendente (material), Presidente/diretoria, Comissão fiscal ou Acesso completo. Os módulos já vêm marcados e dá para ajustar um a um (vira \"Personalizado\").",
-    "Progressão do Programa Educativo conferida: pais e o próprio jovem só consultam. Não conseguem incluir, alterar nem apagar nada (nem pelo celular, nem por outro caminho).",
-    "A janela \"O que há de novo\" não aparece mais na demonstração do site."
+    "Perfis de acesso (menu Administração): Diretoria, Chefes, Jovens, Responsáveis e Comissão Fiscal. Para cada perfil, escolha módulo a módulo: Sem acesso, Só ver ou Ver e editar.",
+    "O administrador do grupo ajusta e salva os perfis do grupo, e pode voltar ao padrão do sistema quando quiser. O padrão do sistema só o administrador do sistema altera.",
+    "O perfil vem de quem a pessoa é: papel em Usuários e cargo na ficha do adulto (Diretoria, Comissão Fiscal). Quem tem mais de um soma os acessos.",
+    "Em Usuários, cada pessoa mostra o perfil dela. O botão de módulos agora serve para uma exceção só daquela pessoa, e tem \"Tirar exceção\" para voltar a seguir os perfis.",
+    "Saíram os perfis prontos da versão 1.50 e a antiga tela \"Permissões por papel\"."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.50.1.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.50.1.exe",
-  "tamanho": 11183314,
-  "sha256": "2db138f7cd184c6225d0cbb0270ce21faa56c0004ac7dc593ad7a9e48bf40846"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.51.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.51.0.exe",
+  "tamanho": 11184628,
+  "sha256": "30efd08fed041314e56dbe36892ffa54b91ac56eed95fb3d289d14efdb59fa27"
 }
