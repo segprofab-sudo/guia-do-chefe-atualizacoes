@@ -1,15 +1,14 @@
 {
-  "versao": "1.54.0",
+  "versao": "1.55.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Proteção de dados (LGPD): Termos de uso e Política de privacidade, com links na tela de entrada e no cadastro.",
-    "No primeiro acesso cada pessoa lê um resumo e aceita os termos. Pais e responsáveis autorizam, em destaque, o uso dos dados dos filhos.",
-    "Identidade do grupo: novo campo Encarregado de dados (quem atende os pedidos das famílias sobre os dados).",
-    "Usuários: o administrador vê quem já aceitou os termos e quem ainda vai aceitar."
+    "Certificados: novo tipo Distintivo do Ramo Filhotes, com um modelo para cada personagem (Tixa, Nina, Paco e Lipe).",
+    "Ao escolher um filhote da Ninhada, o certificado já sai com o ramo certo.",
+    "LEIA-ME do programa instalado atualizado com o resumo das novidades até esta versão."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.54.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.54.0.exe",
-  "tamanho": 11199698,
-  "sha256": "c1ea7b5ad478ee824a3bfef6c388914cb58140cd12ad6979b9367f0d43d983cb"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.55.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.55.0.exe",
+  "tamanho": 11201596,
+  "sha256": "ec92c46b17c990102cd860a7db2458a33cb486271306490f1b7d43c218453211"
 }
