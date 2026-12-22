@@ -1,5 +1,5 @@
 {
-  "versao": "1.45.0",
+  "versao": "1.46.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
@@ -8,8 +8,8 @@
     "Prestação de contas virou uma aba do Financeiro.",
     "Financeiro: fechamento, contabilidade, patrimônio, rateio e conferência do extrato ficam escondidos até o grupo ligar em Estrutura financeira → Regras. Nada foi apagado; grupos que já usavam continuam com eles ligados."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.45.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.45.0.exe",
-  "tamanho": 11145956,
-  "sha256": "a02befe30eed63835e846b4656acfd37ff2a5ae50a7c5e723901c2c00dae24dc"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.46.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.46.0.exe",
+  "tamanho": 11158348,
+  "sha256": "0ebded2eb28b85303d17563dfb434af88d5dac276b8ce3949116d0e1d550dd9b"
 }
