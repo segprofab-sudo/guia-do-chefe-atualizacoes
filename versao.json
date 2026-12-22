@@ -1,13 +1,14 @@
 {
-  "versao": "1.50.0",
+  "versao": "1.50.1",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
     "Perfis prontos de acesso: em Usuários & Perfis → Acessos, escolha Chefe de seção, Assistente de seção, Secretário(a), Diretor(a) financeiro(a), Intendente (material), Presidente/diretoria, Comissão fiscal ou Acesso completo. Os módulos já vêm marcados e dá para ajustar um a um (vira \"Personalizado\").",
-    "Progressão do Programa Educativo conferida: pais e o próprio jovem só consultam. Não conseguem incluir, alterar nem apagar nada (nem pelo celular, nem por outro caminho)."
+    "Progressão do Programa Educativo conferida: pais e o próprio jovem só consultam. Não conseguem incluir, alterar nem apagar nada (nem pelo celular, nem por outro caminho).",
+    "A janela \"O que há de novo\" não aparece mais na demonstração do site."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.50.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.50.0.exe",
-  "tamanho": 11182154,
-  "sha256": "f5254a4838dbf60b9b595d38191cc72485cb27c65df6c0c64b38329465cd6dde"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.50.1.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.50.1.exe",
+  "tamanho": 11183314,
+  "sha256": "2db138f7cd184c6225d0cbb0270ce21faa56c0004ac7dc593ad7a9e48bf40846"
 }
