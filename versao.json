@@ -1,15 +1,18 @@
 {
-  "versao": "1.48.0",
+  "versao": "1.49.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Inscrição em eventos pelos pais: na atividade da Agenda, em \"Participantes e segurança\" → Inscrições, a chefia liga a inscrição pelo celular com prazo, vagas, valor, valor para irmão, forma de pagamento (Pix na hora ou junto com a mensalidade) e recado para os pais. Os responsáveis recebem um aviso.",
-    "Em Minha família (e no Painel dos pais) aparece \"Inscrições abertas\": o responsável inscreve o filho, autoriza na mesma hora e paga pelo Pix do grupo com o valor já preenchido. Pode desistir até o fim do prazo.",
-    "Vagas e fila de espera: lotou, entra na fila sem cobrança; abriu vaga, o primeiro da fila é avisado. Vaga reservada e não paga no prazo volta para a fila.",
-    "O pagamento da inscrição entra no caixa como \"Inscrições\", com recibo, e pode ser conferido pelo extrato do banco em Financeiro → Conferir Pix. A chefia também pode marcar \"Recebi em dinheiro\"."
+    "Avisos para seções escolhidas: em \"Para quem\", marque Grupo todo ou só as seções. A família só recebe e só vê o aviso da seção do filho, e o \"Lido por X de Y\" conta só quem devia ler.",
+    "Quem não confirmar a leitura em 2 dias recebe um lembrete automático (dá para desligar em cada aviso). Na lista de quem leu, o botão \"Lembrar quem não leu\" avisa na hora, no máximo uma vez por dia.",
+    "Botão WhatsApp no aviso: abre o WhatsApp com o texto pronto para mandar no grupo das famílias.",
+    "Lembrete do evento para as famílias 2 dias antes, com data, hora, local, recado da chefia e o que levar. Reunião de sede comum não gera lembrete, para não encher o celular dos pais.",
+    "Inscrições que terminam amanhã: as famílias que ainda não inscreveram o filho recebem um lembrete.",
+    "Cadastro duplicado: \"José da Silva\" e \"jose  da silva\" agora são reconhecidos como o mesmo nome em Jovens, Associados e Chefes (nova ficha de chefe com nome repetido pede confirmação).",
+    "Depois de cada atualização, a chefia vê uma vez esta lista do que mudou. Para ver de novo, toque na versão no rodapé do menu."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.48.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.48.0.exe",
-  "tamanho": 11177582,
-  "sha256": "0d77164f7f0634f949453abd795b5b6891418155e591ea83765f944a7e4f0f73"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.49.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.49.0.exe",
+  "tamanho": 11182380,
+  "sha256": "e6ea40c424760c57f2611460309525c92a2a73b22556fdb502b7ad493c0a1fd2"
 }
