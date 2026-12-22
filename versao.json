@@ -1,14 +1,15 @@
 {
-  "versao": "1.52.0",
+  "versao": "1.53.0",
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Categorias de saída (despesas) completas, com descrição e subcategorias: Atividades e acampamentos, Equipamentos, Sede, Tarifas bancárias, Compras para revenda, Cursos e formação de adultos, Progressão e reconhecimentos, Comunicação, Reembolsos pagos e Outras despesas.",
-    "As categorias que já existiam (Alimentação, Material, Transporte, Manutenção, Taxas) continuam com o mesmo nome e ganharam mais subcategorias. Nenhum lançamento antigo mudou.",
-    "Cada categoria nova cai sozinha na conta certa do plano de contas."
+    "Cadastro de grupo novo só com convite: o administrador do sistema gera o convite em Grupos e manda o link. Cada convite serve uma vez e vale 30 dias.",
+    "Login separado por grupo: na tela de entrada há o campo Grupo (número/UF, ex.: 313/RS). O mesmo usuário pode existir em grupos diferentes. O aparelho lembra o grupo para a próxima vez.",
+    "Quem já tinha login continua entrando do mesmo jeito, com ou sem o grupo preenchido.",
+    "Os cartões de acesso agora trazem o grupo junto do login."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.52.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.52.0.exe",
-  "tamanho": 11186720,
-  "sha256": "a4b5f728cc8862a50793bee5d260f597a3030a526b78f3b80b86e00445c190d5"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.53.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.53.0.exe",
+  "tamanho": 11193199,
+  "sha256": "a0252c672c02041ee2621ad1038348ebaae5a74381989bd494d8c4620179dcb6"
 }
