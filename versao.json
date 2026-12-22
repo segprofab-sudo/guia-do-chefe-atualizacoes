@@ -1,15 +1,15 @@
 {
-  "versao": "1.44.0",
-  "data": "2026-12-15",
+  "versao": "1.45.0",
+  "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Jovem que completou 18 anos: a partir do dia seguinte ao aniversário aparece na ficha dele o aviso com o botão \"Transformar em associado\". O cadastro de associado é criado com os dados do jovem.",
-    "Na mesma janela você escolhe, para cada responsável, Manter ou Remover. Ao remover: quem também cuida de um irmão ou é chefe perde só o vínculo com este jovem; quem tem mensalidades ou pagamentos é desativado (o histórico fica guardado); os outros são apagados e vão para a Lixeira.",
-    "Painel: cartão \"Jovens que fizeram 18 anos\" com quem ainda falta transformar.",
-    "Programa instalado: corrigido o vínculo de responsável com jovem sem seção."
+    "Menu mais enxuto: o Efetivo agora fica dentro do Painel (botão \"Efetivo e frequência\").",
+    "Diário da seção e Atas da seção viraram uma tela só, com as abas \"Reuniões\" e \"Atas e conselhos\".",
+    "Prestação de contas virou uma aba do Financeiro.",
+    "Financeiro: fechamento, contabilidade, patrimônio, rateio e conferência do extrato ficam escondidos até o grupo ligar em Estrutura financeira → Regras. Nada foi apagado; grupos que já usavam continuam com eles ligados."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.44.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.44.0.exe",
-  "tamanho": 11132382,
-  "sha256": "4d80abb799f72209fd62985be1af1454ab3bd17684273576d0dec82d785b4772"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.45.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.45.0.exe",
+  "tamanho": 11145956,
+  "sha256": "a02befe30eed63835e846b4656acfd37ff2a5ae50a7c5e723901c2c00dae24dc"
 }
