@@ -3,13 +3,15 @@
   "data": "2026-12-22",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Menu mais enxuto: o Efetivo agora fica dentro do Painel (botão \"Efetivo e frequência\").",
-    "Diário da seção e Atas da seção viraram uma tela só, com as abas \"Reuniões\" e \"Atas e conselhos\".",
-    "Prestação de contas virou uma aba do Financeiro.",
-    "Financeiro: fechamento, contabilidade, patrimônio, rateio e conferência do extrato ficam escondidos até o grupo ligar em Estrutura financeira → Regras. Nada foi apagado; grupos que já usavam continuam com eles ligados."
+    "Programa Educativo Atualizado da UEB: na ficha do jovem, aba Progressão com os 4 eixos e os 18 blocos de aprendizagem. A etapa (Pistas, Trilha, Rumo, Travessia; Pata-Tenra a Caçador; Escalada a Azimute; Descoberta a Horizonte) muda sozinha pela quantidade de blocos concluídos.",
+    "Ramo Filhotes (Ninhada, 5 a 6 anos e meio): acolhida, distintivos da Tixa, Nina, Paco e Lipe, temas vividos e Caminho para o Lobinho. Proporção de 1 adulto a cada 5 crianças.",
+    "Atividade da Agenda e reunião do Diário: marque os blocos trabalhados e lance para quem participou, sem digitar de novo em cada ficha.",
+    "Marcos, distintivos de etapa entregues, especialidades nível 1 e 2 (ou por projeto no Sênior e Pioneiro) e reconhecimento (Cruzeiro do Sul, Lis de Ouro, Escoteiro da Pátria, Insígnia de B-P) com desafio, autoavaliação e avaliação dos pares.",
+    "Grupo & Seções: cada seção registra se segue o programa anterior ou o atualizado e desde quando (prazo final da UEB: 30/06/2027).",
+    "Painel: distintivos para entregar com lista de compra, e jovens na idade do Caminho ou fora da idade do ramo. A família acompanha a progressão em Minha família."
   ],
   "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.46.0.exe",
   "arquivo": "Atualizar Guia do Chefe 1.46.0.exe",
-  "tamanho": 11158348,
-  "sha256": "0ebded2eb28b85303d17563dfb434af88d5dac276b8ce3949116d0e1d550dd9b"
+  "tamanho": 11156394,
+  "sha256": "5f0fc9a9e61280188127f6733d4baf6920eec9ac5816b6d06568de1ce97eba28"
 }
