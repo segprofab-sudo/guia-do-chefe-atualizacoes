@@ -1,14 +1,15 @@
 {
-  "versao": "1.55.0",
-  "data": "2026-12-22",
+  "versao": "1.56.0",
+  "data": "2026-12-23",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Certificados: novo tipo Distintivo do Ramo Filhotes, com um modelo para cada personagem (Tixa, Nina, Paco e Lipe).",
-    "Ao escolher um filhote da Ninhada, o certificado já sai com o ramo certo.",
-    "LEIA-ME do programa instalado atualizado com o resumo das novidades até esta versão."
+    "Segurança com SHA-256: cada backup do programa instalado ganha um selo. Se o arquivo for alterado, o programa não restaura.",
+    "Registros lacrados: financeiro, mensalidades, recibos, vendas e alterações sensíveis formam uma corrente. Em Auditoria, o botão Conferir agora mostra se algo foi mexido por fora do sistema.",
+    "Recibos, certificados e atas impressos saem com um código de verificação. Qualquer pessoa confere em Verificar documento.",
+    "No pé do menu: Criado por ASTER Gestão e Desenvolvimento · 2026."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.55.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.55.0.exe",
-  "tamanho": 11201596,
-  "sha256": "ec92c46b17c990102cd860a7db2458a33cb486271306490f1b7d43c218453211"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.56.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.56.0.exe",
+  "tamanho": 11207368,
+  "sha256": "876b4b07e320ceec4e2f4837af2846da323140a86c987dff43f4eed4888e9949"
 }
