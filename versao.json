@@ -1,17 +1,17 @@
 {
-  "versao": "1.57.0",
+  "versao": "1.57.1",
   "data": "2026-12-23",
   "motor": "electron-22.3.27",
   "novidades": [
     "Senha errada 5 vezes seguidas: a conta fica bloqueada por 15 minutos (só online).",
     "Chefia e diretoria passam a usar senha forte: 8 ou mais caracteres, com letra maiúscula, minúscula, número e caractere especial. Quem tem senha fraca troca no próximo acesso. Senhas que já vazaram na internet são recusadas.",
-    "Sessão esquecida aberta fecha sozinha: 2 horas sem uso para chefia, 12 horas para famílias e jovens, com aviso 2 minutos antes.",
+    "Sessão esquecida aberta fecha sozinha depois de 15 minutos sem uso, para todos, com aviso 2 minutos antes.",
     "Ficha médica guardada com criptografia no banco online.",
     "O master recebe aviso de entrada de outro estado ou país, de conta bloqueada e de exportação grande; em Auditoria vê os acessos recentes.",
     "Site com proteções extras do navegador e peças do sistema atualizadas."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.57.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.57.0.exe",
-  "tamanho": 11203634,
-  "sha256": "a31b2f649b756623d05fbce151a9951850585673ed23ba118cd4ae33852aa120"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.57.1.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.57.1.exe",
+  "tamanho": 11204289,
+  "sha256": "f80b1bd675dfd72f43a9bc604f2c6e4c302fc4c3d65453393f1f8f115bf91a47"
 }
