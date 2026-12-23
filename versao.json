@@ -1,15 +1,17 @@
 {
-  "versao": "1.56.0",
+  "versao": "1.57.0",
   "data": "2026-12-23",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Segurança com SHA-256: cada backup do programa instalado ganha um selo. Se o arquivo for alterado, o programa não restaura.",
-    "Registros lacrados: financeiro, mensalidades, recibos, vendas e alterações sensíveis formam uma corrente. Em Auditoria, o botão Conferir agora mostra se algo foi mexido por fora do sistema.",
-    "Recibos, certificados e atas impressos saem com um código de verificação. Qualquer pessoa confere em Verificar documento.",
-    "No pé do menu: Criado por ASTER Gestão e Desenvolvimento · 2026."
+    "Senha errada 5 vezes seguidas: a conta fica bloqueada por 15 minutos (só online).",
+    "Chefia e diretoria passam a usar senha forte: 8 ou mais caracteres, com letra maiúscula, minúscula, número e caractere especial. Quem tem senha fraca troca no próximo acesso. Senhas que já vazaram na internet são recusadas.",
+    "Sessão esquecida aberta fecha sozinha: 2 horas sem uso para chefia, 12 horas para famílias e jovens, com aviso 2 minutos antes.",
+    "Ficha médica guardada com criptografia no banco online.",
+    "O master recebe aviso de entrada de outro estado ou país, de conta bloqueada e de exportação grande; em Auditoria vê os acessos recentes.",
+    "Site com proteções extras do navegador e peças do sistema atualizadas."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.56.0.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.56.0.exe",
-  "tamanho": 11207368,
-  "sha256": "876b4b07e320ceec4e2f4837af2846da323140a86c987dff43f4eed4888e9949"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.57.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.57.0.exe",
+  "tamanho": 11203634,
+  "sha256": "a31b2f649b756623d05fbce151a9951850585673ed23ba118cd4ae33852aa120"
 }
