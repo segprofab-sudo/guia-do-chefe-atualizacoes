@@ -1,10 +1,20 @@
 # Guia do Chefe — atualizações
 
-Atualizadores do **Guia do Chefe** (programa instalado / pendrive) do GEMAR Atalaias do Sul 313/RS.
+## 🆕 Programa novo para Windows 10/11 (janela do sistema online)
+
+**[Instalar-Guia-do-Chefe.exe](https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/Instalar-Guia-do-Chefe.exe)** (menos de 1 MB)
+
+O Guia do Chefe agora é **só online**. Este instalador coloca no computador um atalho que abre o sistema numa janela própria,
+usando o Microsoft Edge do Windows (sempre atualizado pelo próprio Windows). Os dados são os mesmos do celular e do tablet.
+Precisa de internet. Não pede senha de administrador do computador.
+
+---
+
+Atualizadores do **programa antigo, sem internet** (programa instalado / pendrive). A **1.58.0 é a última**: depois dela o programa antigo não recebe mais novidades do GEMAR Atalaias do Sul 313/RS.
 
 ## ⬇️ Baixar o atualizador (sempre a versão mais nova)
 
-**[Atualizar-Guia-do-Chefe.exe](https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/Atualizar-Guia-do-Chefe.exe)** — versão atual: **1.57.1** (cerca de 10 MB)
+**[Atualizar-Guia-do-Chefe.exe](https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/Atualizar-Guia-do-Chefe.exe)** — versão atual: **1.58.0** (cerca de 10 MB)
 
 1. Baixe o arquivo acima.
 2. Dê dois cliques. Ele acha o Guia do Chefe instalado, fecha o programa com segurança (salvando os dados) e troca só os arquivos do programa.

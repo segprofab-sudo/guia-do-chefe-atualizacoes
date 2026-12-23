@@ -1,17 +1,17 @@
 {
-  "versao": "1.57.1",
+  "versao": "1.58.0",
   "data": "2026-12-23",
   "motor": "electron-22.3.27",
   "novidades": [
-    "Senha errada 5 vezes seguidas: a conta fica bloqueada por 15 minutos (só online).",
-    "Chefia e diretoria passam a usar senha forte: 8 ou mais caracteres, com letra maiúscula, minúscula, número e caractere especial. Quem tem senha fraca troca no próximo acesso. Senhas que já vazaram na internet são recusadas.",
-    "Sessão esquecida aberta fecha sozinha depois de 15 minutos sem uso, para todos, com aviso 2 minutos antes.",
-    "Ficha médica guardada com criptografia no banco online.",
-    "O master recebe aviso de entrada de outro estado ou país, de conta bloqueada e de exportação grande; em Auditoria vê os acessos recentes.",
-    "Site com proteções extras do navegador e peças do sistema atualizadas."
+    "Esqueci minha senha: na tela de entrada a pessoa pede uma senha nova; o administrador do grupo recebe o aviso e gera a senha provisória com 1 clique, pronta para mandar pelo WhatsApp.",
+    "Verificação em duas etapas para o administrador master e os administradores dos grupos: além da senha, um código de 6 números do app do celular. Ative pelo aviso no topo (prazo: 06/01/2027).",
+    "Primeiros passos: no Painel, a chefia vê a lista do que falta para o grupo começar, com botão para cada item. Na primeira entrada, um roteiro curto explica o sistema (dá para rever no rodapé do menu).",
+    "Erros que aparecerem na tela de qualquer pessoa chegam sozinhos ao suporte, para serem corrigidos antes de virar reclamação.",
+    "O Guia do Chefe passa a ser só online. No computador (Windows 10/11) há um programa novo e leve que abre o sistema numa janela própria.",
+    "Revisão geral de todas as telas e novos testes automáticos das telas mais usadas, no computador e no celular."
   ],
-  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.57.1.exe",
-  "arquivo": "Atualizar Guia do Chefe 1.57.1.exe",
-  "tamanho": 11204289,
-  "sha256": "f80b1bd675dfd72f43a9bc604f2c6e4c302fc4c3d65453393f1f8f115bf91a47"
+  "url": "https://raw.githubusercontent.com/segprofab-sudo/guia-do-chefe-atualizacoes/main/versoes/Atualizar-Guia-do-Chefe-1.58.0.exe",
+  "arquivo": "Atualizar Guia do Chefe 1.58.0.exe",
+  "tamanho": 11223864,
+  "sha256": "6c4362dee2386f7efcd6e252034a12b6b4d8070f37601055ba220f6293c8165b"
 }
